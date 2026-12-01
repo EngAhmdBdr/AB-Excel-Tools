@@ -74,9 +74,7 @@ Suggestions and bug reports are welcome: **abtools.feedback@gmail.com**
 
 **التثبيت:** حمّل أحدث نسخة من [صفحة الإصدارات](https://github.com/EngAhmdBdr/AB-Excel-Tools/releases/latest)، ثم أغلق برنامج Excel وشغّل ملف التثبيت.
 
-**للاقتراحات والملاحظات:**
-
-abtools.feedback@gmail.com
+**للاقتراحات والملاحظات:** abtools.feedback@gmail.com
 
 </div>
 
