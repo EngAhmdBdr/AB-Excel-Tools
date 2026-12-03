@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Free productivity add-in for Microsoft Excel</b><br>
-  The first tool in the <b>AB Tools</b> family — <i>Less Effort. More Results.</i>
+  The first tool in the <b>AB Tools</b> suite — <i>Less Effort. More Results.</i>
 </p>
 
 <p align="center">
